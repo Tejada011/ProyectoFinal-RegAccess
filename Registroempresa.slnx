@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="RegAccess_API/RegAccess_API.csproj" Id="214b87eb-f0ce-4dfe-8279-f0d993e19a1d" />
+  <Project Path="RegAccess_Web/RegAccess_Web.csproj" Id="f52a94d0-6243-4961-bd08-2441383f8e3d" />
   <Project Path="Registroempresa/Registroempresa.csproj" />
 </Solution>
