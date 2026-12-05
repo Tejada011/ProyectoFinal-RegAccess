@@ -15,6 +15,10 @@ namespace RegAccess_Web.Pages
         [BindProperty] public string ApeVis { get; set; }
         [BindProperty] public string EmpVis { get; set; }
 
+        [BindProperty] public int TicketModificar { get; set; }
+        [BindProperty] public string NuevoNombreVis { get; set; }
+        [BindProperty] public string NuevoNombreEmp { get; set; }
+
         [BindProperty] public string IdEmp { get; set; }
         [BindProperty] public string NomEmp { get; set; }
         [BindProperty] public string ApeEmp { get; set; }
@@ -52,6 +56,16 @@ namespace RegAccess_Web.Pages
                 Mensaje = "Visita eliminada correctamente.";
             else
                 Mensaje = "Ticket no encontrado.";
+
+            ListaVisitas = negocio.ObtenerTodas();
+        }
+
+        public void OnPostModificar()
+        {
+            if (negocio.Modificar(TicketModificar, NuevoNombreVis, NuevoNombreEmp))
+                Mensaje = "Información actualizada exitosamente.";
+            else
+                Mensaje = "El ticket ingresado no existe.";
 
             ListaVisitas = negocio.ObtenerTodas();
         }

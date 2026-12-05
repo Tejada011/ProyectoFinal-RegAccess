@@ -162,6 +162,16 @@
         </div>
 
         <div class="card">
+            <h3>Modificar Información</h3>
+            <form method="post" asp-page-handler="Modificar">
+                <input type="number" asp-for="TicketModificar" class="input-box" placeholder="Número de Ticket" required />
+                <input type="text" asp-for="NuevoNombreVis" class="input-box" placeholder="Nuevo Nombre Visitante (opcional)" />
+                <input type="text" asp-for="NuevoNombreEmp" class="input-box" placeholder="Nuevo Nombre Empleado (opcional)" />
+                <button type="submit" class="btn-action">Actualizar Datos</button>
+            </form>
+        </div>
+
+        <div class="card">
             <h3>Visitas Registradas</h3>
             <table>
                 <thead>
